@@ -18,7 +18,7 @@ Initially, `/proc/cmdline` contained `ubi.mtd=11,2048`, `active=linux2,rootfs2,t
 
 ## Compatibility profile
 
-The exact fingerprints below are compatibility gates for the images included in the [reference recovery kit](https://github.com/gh-darvishani/tf-i60-g1-firmware-recovery/releases/download/firmware-reference-v1/tf-i60-g1-recovery-kit.zip). The collection is not a vendor release or an additional license grant. Raw NAND data may differ by device and wear history even with the same model name.
+The exact fingerprints below are compatibility gates. The [reference component package](https://github.com/gh-darvishani/tf-i60-g1-firmware-recovery/releases/download/firmware-components-v1/tf-i60-g1-firmware-components.zip) includes only the kernel and TK images. Supply your own matching authorized rootfs, which is not distributed because it embeds factory security credentials. The collection is not a vendor release or an additional license grant. Raw NAND data may differ by device and wear history even with the same model name.
 
 | Required image file (local, for staging) | Size (bytes) | SHA256 |
 |---|---:|---|
@@ -64,4 +64,4 @@ SUCCESS: Bank 1 is active. Verify modem service in the UI.
 Exit code: 0
 ```
 
-Web UI following reboot: `LTE Status: Connected`, operator `MobinNet`, band `3`, WAN IP assigned, and nonzero DL/UL traffic. The reference run’s private MAC, IP assignment, Wi-Fi password, SIM identity and common-NVRAM dump are not published. The three release images match the required reference profile; the rootfs contains legacy factory-shared security defaults, so it must not be trusted for internet-exposed management. This evidence concerns the original tested device, not a second-unit validation of the repackaged scripts.
+Web UI following reboot: `LTE Status: Connected`, operator `MobinNet`, band `3`, WAN IP assigned, and nonzero DL/UL traffic. The reference run’s private MAC, IP assignment, Wi-Fi password, SIM identity and common-NVRAM dump are not published. The two release images match the required reference profile; the required local rootfs contains legacy factory-shared security defaults, so it must not be trusted for internet-exposed management. This evidence concerns the original tested device, not a second-unit validation of the repackaged scripts.
