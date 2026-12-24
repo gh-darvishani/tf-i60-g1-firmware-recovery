@@ -1,0 +1,23 @@
+# Local configuration, firmware, flash dumps, and personal logs are never committed.
+/config.json
+/firmware/
+/logs/
+/backups/
+*.bin
+*.prg
+*.img
+*.dump
+*.hex
+*.elf
+*.o
+*.log
+*.pcap
+*.pcapng
+*.zip
+*.rar
+*.webp
+*.png
+*.jpg
+.DS_Store
+__pycache__/
+mtd[0-9]*
